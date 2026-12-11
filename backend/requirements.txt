@@ -5,11 +5,11 @@ gunicorn==27.0.1
 python-dotenv==1.2.4
 PyJWT==2.15.1
 pymongo==4.20.2
-openai==3.61.0
-anthropic==2.16.0
-google-genai==3.6.1
+openai==3.66.0
+anthropic==2.18.0
+google-genai==3.8.0
 tiktoken==0.14.0
-pypdf==7.2.0
+pypdf==7.3.1
 requests==2.34.2
 tqdm==4.70.1
-cryptography==50.0.2
+cryptography==51.0.1
